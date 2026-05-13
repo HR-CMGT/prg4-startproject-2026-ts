@@ -1,0 +1,15 @@
+{
+  "name": "prg4-startproject-2026-ts",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build --outDir=docs --base=./"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.2",
+    "vite": "^8.0.12",
+    "excalibur": "^0.32.0"
+  }
+}
